@@ -78,11 +78,11 @@ function Shell() {
         ☰ MENU
       </button>
 
-      <nav className={`app-nav${navOpen ? " open" : ""}`} id="app-nav" aria-label="FABLE-5 workspaces">
+      <nav className={`app-nav${navOpen ? " open" : ""}`} id="app-nav" aria-label="Serio workspaces">
         <div className="app-brand">
-          <NavLink to="/" className="app-brand-mark" aria-label="FABLE-5 home">
+          <NavLink to="/" className="app-brand-mark" aria-label="Serio home">
             <span className="app-brand-swatch" aria-hidden="true" />
-            <span className="app-brand-title">FABLE-5</span>
+            <span className="app-brand-title">Serio</span>
           </NavLink>
           <div className="app-brand-sub">AUTONOMOUS COMPANY CONTROL PLANE</div>
         </div>

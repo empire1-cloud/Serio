@@ -46,7 +46,7 @@ export default function ExecutionRuntimeStatus({ showJobs = false }: { showJobs?
         <div className="page-note">
           {status === 'live'
             ? `Connected to ${baseUrl}. Receipt chain ${health?.receipt_chain_valid ? 'valid' : 'FAILED VALIDATION'}.`
-            : 'Seeded FABLE data remains visible, but it is not labeled as live Cofounder execution.'}
+            : 'Seeded Serio data remains visible, but it is not labeled as live Cofounder execution.'}
           {checkedAt ? ` Last checked ${new Date(checkedAt).toLocaleTimeString()}.` : ''}
         </div>
       </div>

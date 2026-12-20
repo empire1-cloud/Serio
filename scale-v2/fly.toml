@@ -1,4 +1,4 @@
-# Fly.io config for the FABLE-5 control plane.
+# Fly.io config for the Serio control plane.
 #
 # Lives in scale-v2/ so the Docker build context is this directory — the
 # Dockerfile copies package.json, src, migrations, scripts and public from the

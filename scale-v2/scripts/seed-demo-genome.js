@@ -165,7 +165,7 @@ try {
   );
   if (legacy.rows[0].c > 0) {
     throw new Error(
-      `Refusing demo seed: tenant has ${legacy.rows[0].c} unsealed legacy receipt(s). Seal them through the FABLE-5 receipt path first.`,
+      `Refusing demo seed: tenant has ${legacy.rows[0].c} unsealed legacy receipt(s). Seal them through the Serio receipt path first.`,
     );
   }
 

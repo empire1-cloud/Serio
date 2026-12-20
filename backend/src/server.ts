@@ -1376,7 +1376,7 @@ async function getEvidence(id: string) {
 initializeDatabase().catch(console.error);
 
 app.listen(port, () => {
-  console.log(`🚀 Fable-5 Tenant-Isolated Billing Engine running on port ${port}`);
+  console.log(`🚀 Serio Tenant-Isolated Billing Engine running on port ${port}`);
   console.log(`📊 Endpoints:`);
   console.log(`  GET  /api/health`);
   console.log(`  POST /api/payments/checkout-session`);

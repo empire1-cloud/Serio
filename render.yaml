@@ -1,4 +1,4 @@
-# Render blueprint for the FABLE-5 control plane.
+# Render blueprint for the Serio control plane.
 #
 # Provisions the API and its PostgreSQL together, so the database URL is wired
 # in by the platform rather than pasted by hand. Import this file in Render

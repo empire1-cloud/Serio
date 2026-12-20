@@ -5,7 +5,7 @@ export const ENGINES: Engine[] = [
     id: '00',
     name: 'Strategic Intelligence',
     layer: 'strategic',
-    role: 'Decides what deserves attention, resources, and execution now. Ranks everything FABLE-5 could pursue before anything is pursued.',
+    role: 'Decides what deserves attention, resources, and execution now. Ranks everything Serio could pursue before anything is pursued.',
     inputs: ['graded signals', 'canon + negative intelligence', 'portfolio state', 'market telemetry'],
     outputs: ['Ranked Opportunity Graph', 'formal Decision objects', 'recommended next experiments'],
     kpis: ['ranking hit rate vs outcome', 'confidence calibration error', 'time from signal to decision'],

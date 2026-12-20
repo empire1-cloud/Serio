@@ -1,4 +1,4 @@
-# FABLE-5 control plane (scale-v2).
+# Serio control plane (scale-v2).
 #
 # Runs the real Express server — the same code the test suite covers — rather
 # than a reimplementation for a serverless runtime, so what ships is what is

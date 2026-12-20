@@ -1,6 +1,6 @@
-# Fable-5 Backend Service
+# Serio Backend Service
 
-This is the backend service for Fable-5 that handles payment processing and other server-side operations.
+This is the backend service for Serio that handles payment processing and other server-side operations.
 
 ## Architecture
 
@@ -19,7 +19,7 @@ The backend follows a backend-for-frontend (BFF) pattern where:
   - Processing occurs in a transaction with tenant-level RLS
   - Out-of-event-order protection for subscription lifecycle events
   - Idempotent webhook handling (duplicate events are ignored)
-- **Evidence-Driven**: Every Stripe event becomes an evidence record flowing through the Fable-5 Evidence State Machine
+- **Evidence-Driven**: Every Stripe event becomes an evidence record flowing through the Serio Evidence State Machine
 - **Explicit Entitlements**: Access rights are stored in an entitlements table rather than inferred from state
 
 ## Endpoints
@@ -168,7 +168,7 @@ The backend uses the following tables:
 - `subscription_event_cursor`: Tracks latest processed event per subscription (for out-of-order protection)
 - `webhook_processing`: Tracks webhook processing state (idempotency, retries, dead-letter)
 - `stripe_events_raw`: Immutable storage of raw Stripe events
-- `evidence_*`: Fable-5 evidence tables extended with tenant_id and billing-specific fields
+- `evidence_*`: Serio evidence tables extended with tenant_id and billing-specific fields
 
 ## Implementation Notes
 
@@ -191,7 +191,7 @@ Checkout requests require an `idempotencyKey` parameter. This key is stored in t
    - Marks the event as processed in `webhook_processing`
 
 ### Evidence State Machine
-Every Stripe event creates an evidence record that progresses through the standard Fable-5 states:
+Every Stripe event creates an evidence record that progresses through the standard Serio states:
 - PROPOSED → AUTHORIZED → EXECUTED → RECEIPTED → VERIFIED → MEASURED → LEARNED → CANONIZED
 
 Note: Not all events progress through the full sequence (e.g., failed invoice payments stop at RECEIPTED).

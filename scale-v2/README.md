@@ -1,8 +1,8 @@
-# FABLE-5 Scale Evolution · REV 2.0
+# Serio Scale Evolution · REV 2.0
 
-This directory evolves FABLE-5 without deleting or replacing the existing implementation.
+This directory evolves Serio without deleting or replacing the existing implementation.
 
-FABLE-5 remains the complete nine-engine, evidence-governed company control plane:
+Serio remains the complete nine-engine, evidence-governed company control plane:
 
 - 00 Strategic Intelligence
 - 01 Market Intelligence

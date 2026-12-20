@@ -1,4 +1,4 @@
-/* FABLE-5 · Drafting Room controls
+/* Serio · Drafting Room controls
    Palette / texture / grid-scale, persisted to localStorage.
    The page renders fully without this script — it only powers the panel. */
 (function () {

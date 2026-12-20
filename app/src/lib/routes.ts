@@ -1,4 +1,4 @@
-/* Route + access boundaries for the FABLE-5 site.
+/* Route + access boundaries for the Serio site.
 
    One rule, stated once: the marketing site is public, every control-plane
    workspace is private. A private route without a session is refused and

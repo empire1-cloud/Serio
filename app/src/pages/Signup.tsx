@@ -51,7 +51,7 @@ export function Signup() {
       <div className="texture-layer" aria-hidden="true" />
       <main className="auth-main" id="main-content">
         <Sheet
-          eyebrow="FABLE-5 · CONTROL PLANE"
+          eyebrow="Serio · CONTROL PLANE"
           title="Start your organisation"
           note="14 days, the whole product · no card required"
         >

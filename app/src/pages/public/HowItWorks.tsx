@@ -22,7 +22,7 @@ export default function HowItWorks() {
         </div>
         <h1 className="pub-h1">One governed path for every piece of work.</h1>
         <p className="pub-lead">
-          FABLE-5 does not replace the AI. It replaces the assumption that AI output can be trusted because it
+          Serio does not replace the AI. It replaces the assumption that AI output can be trusted because it
           was produced. Work moves through seven stages, and each stage has a gate that must actually pass.
         </p>
       </section>

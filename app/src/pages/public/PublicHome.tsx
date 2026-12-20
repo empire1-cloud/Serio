@@ -199,14 +199,14 @@ const DEPT_WORD =
   ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][DEPT_COUNT] ??
   String(DEPT_COUNT);
 
-const COMPARISON: { today: string; fable: string }[] = [
-  { today: "Buy AI tools", fable: "Run an AI company" },
-  { today: "Separate software", fable: "Unified operating system" },
-  { today: "Activity", fable: "Outcomes" },
-  { today: "Dashboards", fable: "Decisions" },
-  { today: "Reports", fable: "Governance" },
-  { today: "Automation", fable: "Company execution" },
-  { today: "AI assistants", fable: "AI workforce" },
+const COMPARISON: { today: string; serio: string }[] = [
+  { today: "Buy AI tools", serio: "Run an AI company" },
+  { today: "Separate software", serio: "Unified operating system" },
+  { today: "Activity", serio: "Outcomes" },
+  { today: "Dashboards", serio: "Decisions" },
+  { today: "Reports", serio: "Governance" },
+  { today: "Automation", serio: "Company execution" },
+  { today: "AI assistants", serio: "AI workforce" },
 ];
 
 const PROMISES = [
@@ -250,10 +250,10 @@ export default function PublicHome() {
   return (
     <div className="pub-page pub-page--cp">
       {/* 00 — THE HERO: a live company, not a pitch */}
-      <section className="pub-hero pub-hero--live" aria-label="A live company running on FABLE-5">
+      <section className="pub-hero pub-hero--live" aria-label="A live company running on Serio">
         <ParticleCanvas />
         <div className="pub-hero-inner">
-          <SectionLabel num="00" text="FABLE-5 · THE GOVERNANCE LAYER FOR AI-NATIVE COMPANIES" />
+          <SectionLabel num="00" text="Serio · THE GOVERNANCE LAYER FOR AI-NATIVE COMPANIES" />
 
           <h1 className="pub-hero-title pub-hero-title--live">
             This company is <span className="gold-shimmer">alive.</span>
@@ -265,7 +265,7 @@ export default function PublicHome() {
               <span className="pub-console-dots" aria-hidden="true">
                 <i /><i /><i />
               </span>
-              <span className="pub-console-title">FABLE-5 · LIVE COMPANY</span>
+              <span className="pub-console-title">Serio · LIVE COMPANY</span>
               <span className="pub-console-live">
                 <span className="pub-live-dot" /> LIVE
               </span>
@@ -287,7 +287,7 @@ export default function PublicHome() {
           </div>
 
           <p className="pub-hero-sub pub-hero-sub--live">
-            FABLE-5 is the governance layer for AI-native companies. It sits on top of your agents and decides what
+            Serio is the governance layer for AI-native companies. It sits on top of your agents and decides what
             counts as done — across the whole company, strategy to scale, not one automated department.
           </p>
 
@@ -347,7 +347,7 @@ export default function PublicHome() {
         </div>
       </section>
 
-      {/* 02 — TODAY vs FABLE-5 */}
+      {/* 02 — TODAY vs Serio */}
       <section className="pub-section" aria-labelledby="cp-market-title">
         <SectionLabel num="02" text="THE CATEGORY" />
         <h2 id="cp-market-title" className="pub-h2">
@@ -358,14 +358,14 @@ export default function PublicHome() {
             <thead>
               <tr>
                 <th>Today</th>
-                <th>FABLE-5</th>
+                <th>Serio</th>
               </tr>
             </thead>
             <tbody>
               {COMPARISON.map((row) => (
                 <tr key={row.today}>
                   <td>{row.today}</td>
-                  <td className="pub-compare-fable">{row.fable}</td>
+                  <td className="pub-compare-serio">{row.serio}</td>
                 </tr>
               ))}
             </tbody>
@@ -373,7 +373,7 @@ export default function PublicHome() {
         </div>
         <p className="pub-note">
           Salesforce, HubSpot, Monday, Jira, Notion, Stripe, GitHub, OpenAI, Ramp, Rippling — every one solves a
-          department. Nobody says <em className="pub-em">"this runs the company."</em> That's the category FABLE-5
+          department. Nobody says <em className="pub-em">"this runs the company."</em> That's the category Serio
           exists in.
         </p>
       </section>
@@ -388,7 +388,7 @@ export default function PublicHome() {
               <br />
               <span className="pub-remember-dim">People leave. Chats disappear. Docs drift. AI forgets.</span>
               <br />
-              FABLE-5 <span className="gold-shimmer">doesn't.</span>
+              Serio <span className="gold-shimmer">doesn't.</span>
             </h2>
             <p className="pub-remember-sub">
               Every lesson becomes institutional memory. Your company keeps what it learned, what it killed, and why —
@@ -695,7 +695,7 @@ export default function PublicHome() {
           authorized, every outcome accountable.
         </p>
         <p className="pub-lead">
-          Founding access is granted directly by the founder of FABLE-5. No pricing page to hide behind — we prove
+          Founding access is granted directly by the founder of Serio. No pricing page to hide behind — we prove
           it on your own company first.
         </p>
         <div className="pub-hero-actions">

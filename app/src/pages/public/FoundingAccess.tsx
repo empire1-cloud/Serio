@@ -66,7 +66,7 @@ function WaitlistForm() {
           ))}
         </ol>
         <p className="pub-note">
-          Submitting the same email again updates your request. Access is still granted by the founder of FABLE-5 — this
+          Submitting the same email again updates your request. Access is still granted by the founder of Serio — this
           list is where the conversation starts.
         </p>
       </div>
@@ -148,7 +148,7 @@ export default function FoundingAccess() {
         <h1 className="pub-h1">Founding Control Plane.</h1>
         <p className="pub-lead">
           Founding access is a first-class control plane for a founder-run company, granted directly by the
-          founder of FABLE-5. There is no pricing page, no sales team, and no pipeline to join — there is a
+          founder of Serio. There is no pricing page, no sales team, and no pipeline to join — there is a
           conversation about what you want to prove.
         </p>
       </section>

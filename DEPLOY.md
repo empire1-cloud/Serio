@@ -1,6 +1,6 @@
-# Deploying FABLE-5
+# Deploying Serio
 
-The live site at `fable-5-omega.vercel.app` serves only `app/dist` — a static
+A frontend-only Serio deployment serves only `app/dist` — a static
 bundle with no API behind it. Every `/api/*` call lands on static hosting, and
 a POST there returns **405**. That is why founding access fails; sign-in and
 the control plane fail the same way.
@@ -24,6 +24,10 @@ is what is tested.
 
 ## 1 — Provision the API and its database
 
+Use the actual deployed frontend origin when following this guide. Existing
+resource names are intentionally unchanged until a coordinated infrastructure
+migration is approved.
+
 In Render: **New → Blueprint**, point it at this repository. It reads
 [`render.yaml`](render.yaml) and creates a `fable5-control-plane` web service
 plus a `fable5-db` PostgreSQL instance.
@@ -34,7 +38,7 @@ should not decide them:
 
 | Variable | What to put |
 |---|---|
-| `APP_ORIGIN` | `https://fable-5-omega.vercel.app` (comma-separate more origins if you add a custom domain) |
+| `APP_ORIGIN` | `https://<your-serio-frontend>` (comma-separate more origins if you add a custom domain) |
 | `BOOTSTRAP_TENANT_NAME` | Your organisation name, e.g. `Empire-1` |
 | `BOOTSTRAP_ADMIN_EMAIL` | The founder account's email |
 | `BOOTSTRAP_ADMIN_PASSWORD` | A strong password you choose — this is your sign-in |
@@ -112,7 +116,7 @@ not at runtime — setting it without redeploying changes nothing.
 curl https://<your-render-service>.onrender.com/api/health
 
 # CORS allows your front end
-curl -s -D- -o/dev/null -H "Origin: https://fable-5-omega.vercel.app" \
+curl -s -D- -o/dev/null -H "Origin: https://<your-serio-frontend>" \
   https://<your-render-service>.onrender.com/api/health | grep -i access-control-allow-origin
 ```
 

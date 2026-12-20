@@ -26,11 +26,11 @@ export default function PublicShell({
         Skip to content
       </a>
       <header className="pub-nav">
-        <a className="pub-brand" href={href("/")} aria-label="FABLE-5 home">
+        <a className="pub-brand" href={href("/")} aria-label="Serio home">
           <span className="pub-mark" aria-hidden="true">
             ◧
           </span>
-          <span className="pub-brand-name">FABLE-5</span>
+          <span className="pub-brand-name">Serio</span>
           <span className="pub-brand-sub">THE GOVERNANCE LAYER FOR AI-NATIVE COMPANIES</span>
         </a>
 
@@ -76,7 +76,7 @@ export default function PublicShell({
         <div className="pub-foot-grid">
           <div>
             <div className="pub-foot-brand">
-              <span className="pub-mark" aria-hidden="true">◧</span> FABLE-5
+              <span className="pub-mark" aria-hidden="true">◧</span> Serio
             </div>
             <p className="pub-foot-strapline">The governance layer for AI-native companies. Built by a founder, for founders.</p>
           </div>
@@ -94,7 +94,7 @@ export default function PublicShell({
             <div className="pub-foot-head">THE ECOSYSTEM</div>
             <a
               className="pub-foot-ext"
-              href="https://github.com/empire1-cloud/Fable-5"
+              href="https://github.com/empire1-cloud/Serio"
               target="_blank"
               rel="noreferrer"
             >

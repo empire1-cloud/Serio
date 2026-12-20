@@ -10,13 +10,13 @@ const BOUNDARIES = [
 ];
 
 const LIMITS = [
-  "FABLE-5 cannot make bad work good. It can only stop unproven work from being called progress.",
-  "FABLE-5 does not decide strategy for you. It records the decisions you make and the evidence behind them.",
+  "Serio cannot make bad work good. It can only stop unproven work from being called progress.",
+  "Serio does not decide strategy for you. It records the decisions you make and the evidence behind them.",
   "This site makes no claims we cannot back: no testimonials, no certifications, no production metrics.",
 ];
 
 const INDEPENDENCE = [
-  "FABLE-5 is an independent product of Empire-1. It is not affiliated with, endorsed by, sponsored by, or built in partnership with Anthropic or any other AI vendor.",
+  "Serio is an independent product of Empire-1. It is not affiliated with, endorsed by, sponsored by, or built in partnership with Anthropic or any other AI vendor.",
   "AI assistants — including Anthropic's Claude models — were used as engineering and design tools while building this system, the same way an IDE or a compiler is a tool. The governance model, evidence state machine, and control-plane architecture are Empire-1's own work.",
   "The product name is our own and is not a claim of association with any vendor, model, or trademark that may share similar wording.",
   "No AI vendor has reviewed, certified, or approved this system.",
@@ -34,7 +34,7 @@ export default function Trust() {
         <h1 className="pub-h1">Trust is a boundary, not a promise.</h1>
         <p className="pub-lead">
           A system whose whole job is stopping unsupported claims owes you the same standard. These are the
-          boundaries FABLE-5 operates inside, stated up front and enforced in code.
+          boundaries Serio operates inside, stated up front and enforced in code.
         </p>
       </section>
 

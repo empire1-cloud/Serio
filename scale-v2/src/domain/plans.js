@@ -6,7 +6,7 @@
  * rather than re-derived at each call site.
  *
  * WHY A PLATFORM FEE AND NOT PER SEAT
- * FABLE-5's premise is that agents do the work, so a successful customer
+ * Serio's premise is that agents do the work, so a successful customer
  * deliberately runs with few humans. Charging per seat would mean earning less
  * the better the product works — billing for the very thing it removes. The
  * meter is instead the **active market node**: this system's own unit of

@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════
-   FABLE-5 · public commercial site
+   Serio · public commercial site
    Obsidian foundation, amber/gold glassmorphism, restrained magenta and
    cyan pulses. Founder-facing control-plane visual. All styles are
    scoped under .pub so they never fight the control plane.
@@ -1178,7 +1178,7 @@
   letter-spacing: 0.03em;
 }
 
-/* ── today vs fable-5 ──────────────────────────────────────────────── */
+/* ── today vs Serio ──────────────────────────────────────────────── */
 .pub-compare-wrap {
   overflow-x: auto;
   border: 1px solid var(--pub-line);
@@ -1216,7 +1216,7 @@
 .pub-compare tr:last-child td {
   border-bottom: 0;
 }
-.pub-compare td.pub-compare-fable {
+.pub-compare td.pub-compare-serio {
   color: var(--pub-gold-bright);
   font-weight: 600;
 }

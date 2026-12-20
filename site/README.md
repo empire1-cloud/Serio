@@ -1,13 +1,13 @@
-# FABLE-5 · System Blueprint · REV 2.0 — Static Site
+# Serio · System Blueprint · REV 2.0 — Static Site
 
 > **Note:** this static poster has been evolved into a functional product —
 > see [`../app`](../app) for the interactive React/TypeScript Autonomous
 > Company Control Plane (clickable engines, a real mission queue, a working
-> evidence state machine, etc). This directory is kept as-is per
+> evidence state machine, etc). This directory is kept alongside the app per
 > **WE EVOLVE, NEVER DELETE**; it remains a valid, dependency-free static
 > rendering of the same design source for anyone who just wants the poster.
 
-Standalone static implementation of `project/FABLE-5 System Blueprint v2.dc.html`
+Standalone static implementation of the original REV 2.0 blueprint
 (the Claude Design export). Real HTML + CSS + minimal vanilla JavaScript —
 no framework, no build step, no backend, and **no dependency on the Claude
 Design runtime** (`support.js`, `DCLogic`, `sc-for`/`sc-if`, `{{ }}` templates).

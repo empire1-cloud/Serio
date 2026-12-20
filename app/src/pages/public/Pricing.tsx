@@ -107,7 +107,7 @@ export default function Pricing() {
         </div>
         <h1 className="pub-h1">Priced on what you build, not who you hire.</h1>
         <p className="pub-lead">
-          Agents do the work here, so a company running well on FABLE-5 has few people. Charging per seat would
+          Agents do the work here, so a company running well on Serio has few people. Charging per seat would
           bill you for the thing this system removes. The meter is the <strong>active market node</strong> — a
           validated genome running in a real market. You pay more when you have expanded, not when you have
           hired.

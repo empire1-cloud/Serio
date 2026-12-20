@@ -1,4 +1,4 @@
-# FABLE-5 Production Gate
+# Serio Production Gate
 
 The product may be called production-ready only after every check below captures a receipt.
 
@@ -57,4 +57,4 @@ The product may be called production-ready only after every check below captures
 
 ## Compliance boundary
 - These controls create technical evidence useful for SOC 2 readiness and audit support
-- FABLE-5 does not claim SOC 2 Type I or Type II certification until an independent auditor has issued the applicable report
+- Serio does not claim SOC 2 Type I or Type II certification until an independent auditor has issued the applicable report

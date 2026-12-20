@@ -1,12 +1,14 @@
-# FABLE-5 — The Governance Layer for AI-Native Companies
+# Serio — The Governance Layer for AI-Native Companies
 
-![FABLE-5 — the governance layer for AI-native companies](docs/screenshots/01-hero.png)
+![Serio public homepage](docs/screenshots/01-hero.png)
+
+*Local interface preview using sample data; not a production activity receipt.*
 
 An evidence-governed company control plane, built by **Empire-1**. Work does not count
 because an agent says it is done, and money does not move because an agent decided to
 spend it. Both require a receipt.
 
-Autonomous agents produce output fast, and output is not progress. FABLE-5 is the layer
+Autonomous agents produce output fast, and output is not progress. Serio is the layer
 that sits *on top of* agents and decides what counts as done.
 
 ## Operating doctrine
@@ -28,14 +30,12 @@ Which in practice means:
 - **We evolve, never delete.** Blocked results and contradictions are retained as negative
   intelligence, not erased.
 
-## What it looks like
+## Workspaces
 
 **GOD MODE** — the whole company in one server-computed read: every evidence state, all nine
 engines, open escalations, and the ranked opportunity graph. You can see everything. You still
 can't fake anything — the state machine refuses a skipped gate from this screen exactly as it
 does from anywhere else. Omniscience, not permission.
-
-![GOD MODE — every engine, every record, one read](docs/screenshots/05-god-mode.png)
 
 **The company genome** — where the doctrine bites hardest. A section is not marked proven by a
 flag someone set; it is proven only when the evidence attached to it has actually reached
@@ -44,26 +44,18 @@ VERIFIED in the state machine. Attaching evidence proves nothing — a section l
 and the replication-ready gate are all computed from that, so a genome that cannot be promoted
 says exactly why.
 
-![Company Genome — provenness derived from the evidence state machine, replication gate locked with a computed reason](docs/screenshots/06-genome.png)
-
 **The decision ledger** — every row is a real `decisions` row written by Engine 00 the moment
 an opportunity is authorized. The ranking score and factors are the server's own arithmetic,
 not narrated after the fact.
-
-![Decision ledger showing a real authorized decision with Engine 00 ranking factors](docs/screenshots/02-decisions.png)
 
 **The escalation queue** — when Engine 00 refuses a gate (here: an opportunity pushed without
 grade-A/B evidence and a receipt), the refusal is *persisted*, not swallowed. It stays on the
 record until someone resolves it with a stated reason.
 
-![Escalation queue showing a persisted Engine 00 gate refusal awaiting resolution](docs/screenshots/03-escalations.png)
-
 **Pricing and signup** — a stranger creates an organisation self-serve and starts a 14-day
 trial of the whole product. The meter is the active market node, not the seat: agents do the
 work here, so charging per head would bill for the thing the system removes. When a trial
 ends the control plane goes read-only — everything recorded stays readable.
-
-![Pricing — platform fee metered on active market nodes](docs/screenshots/08-pricing.png)
 
 ## Repository layout
 
@@ -74,7 +66,7 @@ ends the control plane goes read-only — everything recorded stays readable.
 | `backend/` | Stripe billing BFF — payment processing kept off the client. |
 | `site/` | Earlier static blueprint site. |
 
-`scale-v2/` evolves FABLE-5 without deleting or replacing the existing implementation. See
+`scale-v2/` evolves Serio without deleting or replacing the existing implementation. See
 [`scale-v2/README.md`](scale-v2/README.md) for the engine list and
 [`scale-v2/PRODUCTION_GATE.md`](scale-v2/PRODUCTION_GATE.md) for what production status would
 require.
@@ -221,6 +213,14 @@ cd app && npm run build    # tsc + vite build
 The `scale-v2` suite starts a real server and needs PostgreSQL reachable at `DATABASE_URL`,
 plus `BOOTSTRAP_ADMIN_EMAIL` and `BOOTSTRAP_ADMIN_PASSWORD` set — `.env.example` covers both.
 
+## Compatibility boundary
+
+Serio is the product name. Existing database role and migration identifiers,
+client storage keys, deployment resource names, signed receipt canonical formats
+and Economic Truth integration identifiers remain stable so this branding update
+does not disconnect existing deployments, invalidate receipt proofs, or erase data. Earlier branded runtime screenshots
+remain in Git history rather than being presented as current Serio screenshots.
+
 ## Honest boundary
 
 `scale-v2` is a production candidate, not production. The full list of receipts still required
@@ -241,9 +241,9 @@ but there is no update or delete surface yet, and market nodes are read-only ove
 
 ## Independence and attribution
 
-![Trust page — operating boundaries, honest limits, and attribution](docs/screenshots/04-trust.png)
+![Serio trust and operating boundaries](docs/screenshots/04-trust.png)
 
-**FABLE-5 is an independent product of Empire-1.** It is not affiliated with,
+**Serio is an independent product of Empire-1.** It is not affiliated with,
 endorsed by, sponsored by, or built in partnership with Anthropic or any other
 AI vendor.
 

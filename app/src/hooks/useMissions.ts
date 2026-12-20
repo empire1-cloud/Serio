@@ -14,7 +14,7 @@ function failure(err: unknown): WriteResult {
 /**
  * Server-backed Mission Queue. A status change here is a real write to your
  * org's database — it is still not a claim that any external system executed
- * anything. FABLE-5 records intent and evidence; it does not run your vendors.
+ * anything. Serio records intent and evidence; it does not run your vendors.
  *
  * There is no delete. A mission that turned out to be wrong is archived and
  * kept as negative intelligence.

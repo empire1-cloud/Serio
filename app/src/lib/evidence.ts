@@ -1,4 +1,4 @@
-/* The Evidence State Machine — FABLE-5's core primitive.
+/* The Evidence State Machine — Serio's core primitive.
    PROPOSED → AUTHORIZED → EXECUTED → RECEIPTED → VERIFIED → MEASURED → LEARNED → CANONIZED
    No state may be skipped; every transition has explicit requirements.
    Anti-Fake Progress: nothing may be shown as verified unless these rules pass. */

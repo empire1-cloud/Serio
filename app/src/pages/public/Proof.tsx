@@ -35,7 +35,7 @@ export default function Proof() {
         </div>
         <h1 className="pub-h1">Proof is the product.</h1>
         <p className="pub-lead">
-          FABLE-5's first job is to make the difference between a claim and a verified result visible. The case
+          Serio's first job is to make the difference between a claim and a verified result visible. The case
           below is the system doing that job on its own first real run. It is told without invented numbers —
           the timestamps are real, the sequence is real, and the outcome is real.
         </p>

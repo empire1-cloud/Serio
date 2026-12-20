@@ -34,7 +34,7 @@ export function assertTransition(currentState, nextState, context = {}) {
   if (currentState === nextState) return true;
   if (NEXT[currentState] !== nextState) {
     throw new EvidenceTransitionError(
-      `State transition refused: ${currentState} → ${nextState}. FABLE-5 does not permit skipped gates.`,
+      `State transition refused: ${currentState} → ${nextState}. Serio does not permit skipped gates.`,
       "STATE_SKIP_REFUSED"
     );
   }

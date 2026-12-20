@@ -55,7 +55,7 @@ export default function Shell({ route, children }: { route: string; children: Re
         </button>
         <div className="topbar-brand">
           <span className="topbar-mark" aria-hidden="true">◧</span>
-          <span className="topbar-name">FABLE-5</span>
+          <span className="topbar-name">Serio</span>
           <span className="topbar-sub">Autonomous Company Control Plane</span>
         </div>
         <div className="topbar-context">

@@ -1,4 +1,4 @@
-/* FABLE-5 · domain types
+/* Serio · domain types
    Source of truth for the product's data model. Demo data lives in src/data;
    mutable demo state lives in src/state. */
 

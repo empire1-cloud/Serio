@@ -1,8 +1,7 @@
-# FABLE-5 · Autonomous Company Control Plane
+# Serio · Autonomous Company Control Plane
 
-The first functional FABLE-5 product — a React + TypeScript + Vite application
-that turns the six-panel REV 2.0 blueprint (`project/FABLE-5 System Blueprint
-v2.dc.html`) from a static diagram into an operating surface: engines you can
+The first functional Serio product — a React + TypeScript + Vite application
+that turns the six-panel REV 2.0 blueprint (original design export) from a static diagram into an operating surface: engines you can
 inspect, a mission queue you can filter, evidence records you can (attempt to)
 advance under real rules, genomes you can drill into, resources you can
 allocate, and governance controls that actually gate what the demo state will
@@ -25,7 +24,7 @@ For full functionality including billing (SHEET 7), you must also run the
 backend server:
 
 ```sh
-# In a separate terminal, from the fable-5 root:
+# In a separate terminal, from the Serio repository root:
 cd backend
 npm install
 npm run dev       # http://localhost:3001
@@ -142,7 +141,7 @@ Selections persist via `localStorage` (`fable5.draftingRoom`).
 
 ## Independence and attribution
 
-FABLE-5 is an independent product of Empire-1. It is not affiliated with,
+Serio is an independent product of Empire-1. It is not affiliated with,
 endorsed by, sponsored by, or built in partnership with Anthropic or any other
 AI vendor. AI assistants — including Anthropic's Claude models — were used as
 engineering and design tools while building this system. The governance model,

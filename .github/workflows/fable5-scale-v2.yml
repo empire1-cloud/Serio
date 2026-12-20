@@ -1,9 +1,11 @@
-name: FABLE-5 Scale V2
+name: Serio Scale V2
 
 on:
   pull_request:
     paths:
       - 'scale-v2/**'
+      - 'app/**'
+      - 'site/**'
       - '.github/workflows/fable5-scale-v2.yml'
   push:
     branches:
@@ -38,7 +40,7 @@ jobs:
       DATABASE_ADMIN_URL: postgresql://fable5:fable5-ci-password@127.0.0.1:5432/fable5
       DATABASE_URL: postgresql://fable5_app:fable5-app-ci-password@127.0.0.1:5432/fable5
       APP_DB_PASSWORD: fable5-app-ci-password
-      BOOTSTRAP_TENANT_NAME: FABLE-5 CI
+      BOOTSTRAP_TENANT_NAME: Serio CI
       BOOTSTRAP_ADMIN_EMAIL: admin-ci@empire1.invalid
       BOOTSTRAP_ADMIN_PASSWORD: CI-only-password-113!
       SESSION_SECRET: CI-only-session-secret-that-is-more-than-32-bytes
@@ -58,3 +60,19 @@ jobs:
       - run: npm run migrate
       - run: npm run bootstrap
       - run: npm test
+
+  app-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build

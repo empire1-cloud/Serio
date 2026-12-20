@@ -1,9 +1,9 @@
 {
-  "name": "fable5-scale-v2",
+  "name": "serio-scale-v2",
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "FABLE-5 evidence-governed company control plane",
+  "description": "Serio evidence-governed company control plane",
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",

@@ -48,7 +48,7 @@ export function Login() {
       <div className="texture-layer" aria-hidden="true" />
       <main className="auth-main" id="main-content">
         <Sheet
-          eyebrow="FABLE-5 · CONTROL PLANE"
+          eyebrow="Serio · CONTROL PLANE"
           title="Sign in"
           note="server-authoritative · every record below belongs to your org and no one else's"
         >

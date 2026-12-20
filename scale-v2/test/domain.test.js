@@ -5,7 +5,7 @@ import { assertTransition, EvidenceTransitionError } from "../src/domain/evidenc
 import { rankOpportunity } from "../src/domain/ranking.js";
 import { evaluateIntentToken } from "../src/domain/spend.js";
 
-test("FABLE-5 preserves exactly nine engines", () => {
+test("Serio preserves exactly nine engines", () => {
   assert.equal(ENGINE_REGISTRY.length, 9);
   assert.deepEqual(ENGINE_REGISTRY.map((e) => e.id), ["00","01","02","03","04","05","06","07","08"]);
 });
